@@ -37,4 +37,3 @@ During development, the following HTTP status codes were validated to ensure com
 *Project developed for academic purposes.*
 
 ---
-*Laboratorio realizado para fines académicos.*
